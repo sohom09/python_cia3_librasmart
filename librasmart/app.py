@@ -680,7 +680,7 @@ with st.sidebar:
 L0 = get_live(live_on, refresh, demo)
 st.markdown(
     f'<div class="hero"><div><div class="hero-title">CHRIST LibraSmart</div>'
-    f'<div class="hero-sub">Library seat occupancy and book demand analytics</div></div>'
+    f'<div class="hero-sub">Library seat occupancy and book demand analytics dashboard</div></div>'
     f'<div class="live-pill"><span class="dot {"" if live_on else "off"}"></span>'
     f'{"Live" if live_on else "Paused"} &middot; {"demo clock" if demo else "IST"}</div></div>',
     unsafe_allow_html=True)
